@@ -1,6 +1,6 @@
 # ============================
 # Windows PowerShell CI/CD Script
-# Node.js + Minikube Deployment
+# Node.js + Minikube Deployment 
 # ============================
 
 $ErrorActionPreference = "Stop"
